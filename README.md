@@ -66,6 +66,8 @@ How do we measure success beyond accuracy?
 |:----:|-----------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------:|
 | AAAI 2026 | [Partially Shared Concept Bottleneck Models](https://arxiv.org/abs/2511.22170) |  [Code](https://github.com/7494zdl/PS-CBM)|
 | arXiv 2026 | [Selecting Decision-Relevant Concepts in Reinforcement Learning](https://arxiv.org/abs/2604.04808) |  [Code](https://github.com/naveenr414/concept_decisions)|
+| arXiv 2026 | [What Truly Grounds a Concept? Evidence-Aligned Concept Bottleneck Model](https://arxiv.org/abs/2611.37635) | - |
+| arXiv 2026 | [Do Concept Bottlenecks See What They Say? Auditing Concept Faithfulness Beyond Accuracy](https://arxiv.org/abs/2612.16532) | - |
 
 #### 2025
 | Publication |    Paper Title     |   Code/Project                                                 |
